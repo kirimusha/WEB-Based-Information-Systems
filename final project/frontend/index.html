@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lexicon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Lexicon</h1>
+
+<input type="search" id="search" placeholder="Search terms" aria-label="Search">
+<button id="filterBtn">Filters</button>
+<button id="addBtn">Add term</button>
+<button id="papersBtn">Sources</button>
+
+<div id="filters">
+    Category <select id="category"><option value="">All categories</option></select>
+    Source <select id="paper"><option value="">All sources</option></select>
+    <button id="apply">Apply</button>
+    <button id="resetFilters">Reset</button>
+</div>
+
+<div id="sources">
+    <h2>Sources</h2>
+    <ol id="papers"></ol>
+    <button id="newPaper">Add source</button>
+    <form id="paperForm">
+        <label>Title <input name="title" required maxlength="500"></label>
+        <label>Authors <input name="authors" required></label>
+        <label>Year <input name="year" type="number" min="1" max="9999"></label>
+        <label>DOI <input name="doi" maxlength="255"></label>
+        <button>Save source</button>
+        <button type="button" class="cancel">Cancel</button>
+    </form>
+</div>
+
+<form id="termForm">
+    <h2 id="heading">Add term</h2>
+    <input type="hidden" name="id">
+    <label>Term <input name="term" maxlength="150" required></label>
+    <label>Translation <input name="translation" maxlength="255" required></label>
+    <label>Category <select name="category_id" required></select></label>
+    <label>Definition <textarea name="definition"></textarea></label>
+    <div id="reference">
+        <label>Source <select name="paper_id"><option value="">No source</option></select></label>
+        <label>Context <textarea name="context"></textarea></label>
+        <label>Page <input name="page" type="number" min="1"></label>
+    </div>
+    <button>Save term</button>
+    <button type="button" class="cancel">Cancel</button>
+</form>
+
+<p id="error" role="alert"></p>
+<div id="details">
+    <h2 id="word"></h2>
+    <p id="definition"></p>
+    <div id="examples"></div>
+    <button id="edit">Edit</button>
+    <button id="remove">Delete</button>
+</div>
+
+<p>Terms found: <span id="count">0</span></p>
+<table>
+    <thead><tr><th>Term</th><th>Translation</th><th>Category</th></tr></thead>
+    <tbody id="list"></tbody>
+</table>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+    if (!window.jQuery) document.write('<script src="/lexicon-jquery.min.js"><\/script>');
+</script>
+<script src="script.js"></script>
+</body>
+</html>

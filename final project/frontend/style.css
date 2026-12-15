@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff6ec;
+    color: #412b24;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 10px;
+    overflow-wrap: anywhere;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #e0c6b3;
+    padding: 8px;
+    text-align: left;
+}
+
+h1, h2 { color: #713520; }
+a { color: #893e28; }
+table { background: #fffefa; }
+th { background: #f3cbaa; color: #492419; }
+tbody tr:nth-child(even) { background: #fceee1; }
+tbody tr:hover { background: #f9eadb; }
+tr.selected td { background: #f5d8c4; }
+#error { color: darkred; }
+
+form, #filters, #sources, #details {
+    display: none;
+    background: #fffdf7;
+    border: 1px solid #e0c6b3;
+    padding: 10px;
+    margin-top: 12px;
+}
+
+label { display: block; }
+input, select, textarea, button { margin: 4px 0; }
+input, select, textarea { width: 240px; max-width: 95%; }
+textarea { vertical-align: top; }
+
+input, select, textarea, button {
+    padding: 6px 9px;
+    border: 1px solid #c69e83;
+    border-radius: 4px;
+    background: white;
+    color: #412b24;
+}
+
+button { background: #f8ddc6; color: #612b17; cursor: pointer; }
+#addBtn, #apply, #newPaper, form button:first-of-type {
+    background: #94472f;
+    border-color: #94472f;
+    color: white;
+}
+#remove { background: #f9ded6; color: #812e25; border-color: #ce9383; }
+button:hover { filter: brightness(94%); }
+:focus-visible { outline: 2px solid #bb592d; }
+
+#details, #sources, #termForm {
+    padding: 18px;
+    line-height: 1.5;
+}
+
+h2 { margin-top: 0; }
+#sources li { margin-bottom: 12px; }
+#examples p { border-left: 3px solid #d99667; padding-left: 12px; }
