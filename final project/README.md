@@ -8,6 +8,14 @@ Built with PHP, MySQL and jQuery AJAX. [Read the project report](report.pdf).
 
 ![Filtering terms by category and source](screenshots/filters.png)
 
+## Architecture
+
+![Browser, PHP API and MySQL database](screenshots/lexicon.png)
+
+## Database schema
+
+![Relationships between terms, categories, papers and occurrences](screenshots/lexicon-er.png)
+
 ## Run locally
 
 Import [lexicon.sql](database/lexicon.sql) into an empty MySQL database named `lexicon`. Check the connection settings in [db.php](backend/db.php) and set `LEXICON_DB_PASSWORD` in the PHP server environment. Serve this folder with PHP 8.3 and MySQLi, then open `frontend/`.
